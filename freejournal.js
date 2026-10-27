@@ -207,7 +207,7 @@ const Hero = () => /*#__PURE__*/React.createElement("section", {
   className: "btn btn-ghost"
 }, "Read the story")), /*#__PURE__*/React.createElement("div", {
   className: "product-hero-meta"
-}, "JotBee v1.3.0 \xB7 iOS 17.0+ \xB7 macOS 14.0+ \xB7 Always free")), /*#__PURE__*/React.createElement("div", {
+}, "JotBee v1.4.0 \xB7 iOS 17.0+ \xB7 macOS 14.0+ \xB7 Always free")), /*#__PURE__*/React.createElement("div", {
   className: "devices-row",
   style: {
     maxWidth: "720px",
