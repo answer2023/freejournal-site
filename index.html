@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JotBee — A free journal that just lets you write · freejournal.app</title>
-    <meta name="description" content="JotBee is a free, native journal app for iOS and macOS. No accounts, no subscriptions, no ads. Built by an indie studio. The app behind freejournal.app since March 2025.">
+    <title>JotBee — A private journal that just lets you write · freejournal.app</title>
+    <meta name="description" content="JotBee is a native journal app for iPhone and Mac. No account, no ads, no tracking. Your entries stay on your device and sync through your own iCloud. Free to download; JotBee Plus is optional.">
     <link rel="canonical" href="https://freejournal.app/">
     <link rel="alternate" hreflang="en" href="https://freejournal.app/">
     <link rel="alternate" hreflang="zh-CN" href="https://jotbee.app/">
@@ -14,12 +14,23 @@
     <meta name="apple-itunes-app" content="app-id=6761894417">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://freejournal.app/">
-    <meta property="og:title" content="JotBee — A free journal that just lets you write">
-    <meta property="og:description" content="A free, native journal app for iOS and macOS. No accounts, no subscriptions, no ads.">
+    <meta property="og:title" content="JotBee — A private journal that just lets you write">
+    <meta property="og:description" content="A native journal for iPhone and Mac. No account, no ads. Your journal stays in your own iCloud.">
     <meta property="og:image" content="https://freejournal.app/assets/og-image.png">
     <meta name="twitter:card" content="summary_large_image">
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"SoftwareApplication","name":"JotBee","applicationCategory":"LifestyleApplication","operatingSystem":"iOS 17.0+, macOS 14.0+","softwareVersion":"1.4.0","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://apps.apple.com/app/jotbee/id6761894417","url":"https://freejournal.app/"}
+    {"@context":"https://schema.org","@type":"SoftwareApplication","name":"JotBee","alternateName":"JotBee Journal","applicationCategory":"LifestyleApplication","operatingSystem":"iOS 17.0+, macOS 14.0+","softwareVersion":"1.5","description":"A private journal app for iPhone and Mac. Write text, add photos and voice notes. No account, no ads, no tracking. Entries stay on your device and sync through your own iCloud; the developer runs no server and cannot read them. Export to Markdown anytime.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"Free to download. Optional JotBee Plus (monthly, yearly or lifetime) as in-app purchase."},"featureList":["Text, photos and voice notes in one entry","Sync between iPhone and Mac through your own iCloud","No account, no ads, no analytics or tracking SDKs","Export all entries to Markdown","Full-text search and tag filters","9 interface languages"],"downloadUrl":"https://apps.apple.com/app/id6761894417","url":"https://freejournal.app/","author":{"@type":"Organization","name":"ClearSky","url":"https://tangzhihong.com/"}}
+    </script>
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"Where is my JotBee journal stored? Can the developer read it?","acceptedAnswer":{"@type":"Answer","text":"Entries are stored on your device. If iCloud is on, they sync through the private database of your own iCloud account to your other devices. JotBee has no account system and no server of its own, so the developer cannot read your entries. Turn iCloud off and they stay only on the device."}},
+    {"@type":"Question","name":"Do I need an account to use JotBee?","acceptedAnswer":{"@type":"Answer","text":"No. There is no sign-up, email or phone number. Open the app and write."}},
+    {"@type":"Question","name":"Does JotBee have ads or tracking?","acceptedAnswer":{"@type":"Answer","text":"No ads, and no analytics or tracking SDKs."}},
+    {"@type":"Question","name":"Can I export my journal?","acceptedAnswer":{"@type":"Answer","text":"Yes. Everyone can export all entries to Markdown, a plain-text format any editor can open. On Mac, photos are exported into a folder alongside. JotBee Plus adds PDF export by month or quarter."}},
+    {"@type":"Question","name":"Is JotBee free?","acceptedAnswer":{"@type":"Answer","text":"JotBee is free to download and write in. JotBee Plus is optional and unlocks extras such as PDF export, more themes, more notebooks and photo layouts. People who downloaded JotBee as early users get Plus free forever, recognized automatically."}},
+    {"@type":"Question","name":"Which devices does JotBee support?","acceptedAnswer":{"@type":"Answer","text":"iPhone (iOS 17 or later) and Mac (macOS 14 or later), in 9 interface languages."}},
+    {"@type":"Question","name":"Does JotBee record weather and location?","acceptedAnswer":{"@type":"Answer","text":"Only if you turn it on. Weather and location are off by default and can be enabled in Settings."}}
+    ]}
     </script>
     <link rel="stylesheet" href="styles.css">
     <script crossorigin src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"></script>
@@ -27,7 +38,25 @@
 </head>
 <body>
     <a href="#main" class="skip-nav">Skip to main content</a>
-    <div id="root"></div>
+    <div id="root">
+        <!-- Static summary for crawlers and no-JS readers; replaced when the page script runs. -->
+        <main id="main" style="max-width:720px;margin:48px auto;padding:0 24px;font-family:-apple-system,BlinkMacSystemFont,sans-serif;line-height:1.6">
+            <h1>JotBee — a private journal that just lets you write</h1>
+            <p>JotBee is a native journal app for iPhone and Mac, made by ClearSky, an independent developer. Write text, add photos and voice notes. Open it, write, close it.</p>
+            <h2>Private by design</h2>
+            <ul>
+                <li>No account: no sign-up, email or phone number.</li>
+                <li>No server of ours: entries stay on your device and sync through your own iCloud, so the developer cannot read them.</li>
+                <li>No ads, no analytics or tracking SDKs.</li>
+            </ul>
+            <h2>Your data, yours to take</h2>
+            <p>Export everything to Markdown anytime. On Mac, photos come along in a folder. JotBee Plus adds PDF export by month or quarter.</p>
+            <h2>Price</h2>
+            <p>Free to download and write in. JotBee Plus is optional (monthly, yearly or lifetime). Early users get Plus free forever.</p>
+            <h2>Requirements</h2>
+            <p>iOS 17.0+ and macOS 14.0+. 9 interface languages. <a href="https://apps.apple.com/app/id6761894417">Get JotBee on the App Store</a> · <a href="privacy.html">Privacy policy</a></p>
+        </main>
+    </div>
     <script src="freejournal.js" defer></script>
 </body>
 </html>

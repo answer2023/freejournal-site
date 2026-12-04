@@ -194,7 +194,7 @@ const Hero = () => /*#__PURE__*/React.createElement("section", {
   className: "product-hero-icon"
 }), /*#__PURE__*/React.createElement("h1", null, "A free journal,", /*#__PURE__*/React.createElement("br", null), "that just lets you write."), /*#__PURE__*/React.createElement("p", {
   className: "product-hero-tag"
-}, "No accounts. No subscriptions. No ads.", /*#__PURE__*/React.createElement("br", null), "Open it, write, close it. That\u2019s the whole product."), /*#__PURE__*/React.createElement("div", {
+}, "No accounts. No ads. Your journal stays in your own iCloud.", /*#__PURE__*/React.createElement("br", null), "Open it, write, close it. That\u2019s the whole product."), /*#__PURE__*/React.createElement("div", {
   className: "cta-buttons"
 }, /*#__PURE__*/React.createElement("a", {
   href: "#download",
@@ -207,7 +207,7 @@ const Hero = () => /*#__PURE__*/React.createElement("section", {
   className: "btn btn-ghost"
 }, "Read the story")), /*#__PURE__*/React.createElement("div", {
   className: "product-hero-meta"
-}, "JotBee v1.4.0 \xB7 iOS 17.0+ \xB7 macOS 14.0+ \xB7 Always free")), /*#__PURE__*/React.createElement("div", {
+}, "JotBee v1.5 \xB7 iOS 17.0+ \xB7 macOS 14.0+ \xB7 Free to download")), /*#__PURE__*/React.createElement("div", {
   className: "devices-row",
   style: {
     maxWidth: "720px",
@@ -446,7 +446,7 @@ const Origin = () => /*#__PURE__*/React.createElement("section", {
   className: "origin-step-name"
 }, "JotBee"), /*#__PURE__*/React.createElement("div", {
   className: "origin-step-tag"
-}, "today"), /*#__PURE__*/React.createElement("p", null, "Recording isn\u2019t just for parents \u2014 everyone deserves a little bee that helps gather the moments. Two months from idea to ship, the app became JotBee: native SwiftUI, iCloud sync, AI Reflect, free for everyone. Same idea. Better craft."))), /*#__PURE__*/React.createElement("div", {
+}, "today"), /*#__PURE__*/React.createElement("p", null, "Recording isn\u2019t just for parents \u2014 everyone deserves a little bee that helps gather the moments. Two months from idea to ship, the app became JotBee: native SwiftUI, iCloud sync, AI Reflect, free to download. Same idea. Better craft."))), /*#__PURE__*/React.createElement("div", {
   className: "origin-quote"
 }, /*#__PURE__*/React.createElement("p", null, "\u201CI\u2019m not a programmer. I work an office job at an insurance company. But I know exactly what I want. AI is my development partner \u2014 I define the experience, AI writes the code. Like renovating a house: I can\u2019t lay bricks, but I know exactly what kind of home I want to live in.\u201D"), /*#__PURE__*/React.createElement("div", {
   className: "origin-quote-cite"
@@ -463,12 +463,12 @@ const CTA = () => /*#__PURE__*/React.createElement("section", {
   className: "eyebrow"
 }, "start writing"), /*#__PURE__*/React.createElement("h2", {
   className: "headline-section"
-}, "Free forever. Download and write."), /*#__PURE__*/React.createElement("p", {
+}, "Free to download. Just write."), /*#__PURE__*/React.createElement("p", {
   className: "subtitle",
   style: {
     margin: "16px auto 0"
   }
-}, "No trial. No paywall. No ads. Just a journal."), /*#__PURE__*/React.createElement("div", {
+}, "No account. No ads. JotBee Plus is optional \u2014 early users get it free forever."), /*#__PURE__*/React.createElement("div", {
   className: "cta-buttons"
 }, /*#__PURE__*/React.createElement("a", {
   href: "https://apps.apple.com/app/jotbee/id6761894417",

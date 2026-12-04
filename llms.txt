@@ -1,0 +1,20 @@
+# JotBee
+
+> JotBee is a private journal app for iPhone and Mac by ClearSky, an independent developer. No account, no ads, no tracking. Entries stay on the user's device and sync through the user's own iCloud; the developer runs no server and cannot read them.
+
+## Key facts
+
+- Platforms: iPhone (iOS 17.0+) and Mac (macOS 14.0+). 9 interface languages.
+- Content: text, photos and voice notes in one entry; full-text search; tag filters; themes and fonts.
+- Privacy: no sign-up; no developer server; sync via the user's own iCloud private database; no ads; no analytics or tracking SDKs.
+- Weather and location: off by default; recorded only if the user turns them on in Settings.
+- Export: all entries to Markdown for everyone (on Mac, photos are exported into a folder); PDF export by month or quarter with JotBee Plus.
+- Price: free to download. JotBee Plus is optional (monthly, yearly or lifetime in-app purchase). Early users get Plus free forever, recognized automatically.
+- App Store: https://apps.apple.com/app/id6761894417
+
+## Links
+
+- [Home](https://freejournal.app/)
+- [Privacy policy](https://freejournal.app/privacy.html)
+- [Chinese site](https://jotbee.app/)
+- [Developer](https://tangzhihong.com/)
