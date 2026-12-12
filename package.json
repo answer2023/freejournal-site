@@ -1,0 +1,23 @@
+{
+  "name": "freejournal-site",
+  "version": "1.0.0",
+  "description": "freejournal.app \u2014 English product site for JotBee (Eleventy)",
+  "scripts": {
+    "build": "eleventy && EXT_SLICES=0 python3 tools/subset-fonts.py",
+    "serve": "eleventy --serve"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/answer2023/freejournal-site.git"
+  },
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/answer2023/freejournal-site/issues"
+  },
+  "homepage": "https://github.com/answer2023/freejournal-site#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "markdown-it-footnote": "^4.0.0"
+  },
+  "private": true
+}

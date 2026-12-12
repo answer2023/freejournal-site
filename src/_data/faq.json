@@ -1,0 +1,16 @@
+[
+  {"q": "Where is my JotBee journal stored? Can the developer read it?",
+   "a": "Entries are stored on your device. If iCloud is on, they sync through the private database of your own iCloud account to your other devices. JotBee has no account system and no server of its own, so the developer cannot read your entries. Turn iCloud off and they stay only on the device."},
+  {"q": "Do I need an account to use JotBee?",
+   "a": "No. There is no sign-up, email or phone number. Open the app and write."},
+  {"q": "Does JotBee have ads or tracking?",
+   "a": "No ads, and no analytics or tracking SDKs."},
+  {"q": "Can I export my journal?",
+   "a": "Yes. Everyone can export all entries to Markdown, a plain-text format any editor can open. On Mac, photos are exported into a folder alongside. JotBee Plus adds PDF export by month or quarter, with your first photo as the cover."},
+  {"q": "Is JotBee free?",
+   "a": "JotBee is free to download and write in. JotBee Plus is optional and unlocks extras such as PDF export, more themes, more notebooks and photo layouts. Early users get Plus free forever: download now and you are still an early user. The app recognizes you automatically, no code needed."},
+  {"q": "Which devices does JotBee support?",
+   "a": "iPhone and iPad (iOS and iPadOS 17.0 or later) and Mac (macOS 14.0 or later), in 9 interface languages."},
+  {"q": "Does JotBee record weather and location?",
+   "a": "Only if you turn it on. Weather and location are off by default and can be enabled in Settings."}
+]

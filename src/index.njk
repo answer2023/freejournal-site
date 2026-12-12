@@ -1,0 +1,122 @@
+---
+layout: base.njk
+permalink: /
+---
+<header id="top" class="hero product">
+  <img class="app-icon" src="/assets/jotbee-icon-192.png" width="96" height="96" alt="JotBee app icon">
+  <h1>A free journal<br><span class="hl">that just lets you write.</span></h1>
+  <p class="lead">No account. No ads. Your journal stays in your own iCloud. Open it, write, close it — that’s the whole product.</p>
+  <div class="actions">
+    <a class="btn" href="{{ site.appStore }}">Download on the App Store</a>
+    <a class="inline" href="#domain">Why this domain</a>
+  </div>
+  <p class="sub">v{{ site.version }} · iPhone · iPad · Mac · Free to download, Plus optional</p>
+</header>
+
+<section class="section">
+  <div class="three principles">
+    <div class="principle"><h3>Opens to the page</h3><p>No splash screen, no onboarding. It opens straight to the editor.</p></div>
+    <div class="principle"><h3>Yours alone</h3><p>No sign-up, no server of ours. Entries sync only through your own iCloud, so we can’t read them.</p></div>
+    <div class="principle"><h3>Take it with you</h3><p>Export everything to Markdown anytime. Nothing is locked in.</p></div>
+  </div>
+</section>
+
+<section id="features" class="section stack">
+  <h2 class="h2">What it does</h2>
+  <div>
+    {%- for f in features %}
+    <div class="row">
+      <h3 class="t">{{ f.name }}</h3>
+      <span class="d"><span>{{ f.text }}</span></span>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section id="privacy" class="band">
+  <div class="cols">
+    <div class="col-head">
+      <h2 class="h2">Private by design</h2>
+      <p>Privacy comes from the architecture, not from a promise.</p>
+    </div>
+    <div>
+      <ul class="facts">
+        <li><strong>No sign-up.</strong> No account, email or phone number. Open the app and write.</li>
+        <li><strong>No server of ours.</strong> Entries live on your device and sync through your own iCloud private database. We can’t read them.</li>
+        <li><strong>No ads, no tracking.</strong> No analytics or tracking SDKs.</li>
+        <li><strong>Weather and location are off by default.</strong> Nothing is recorded until you switch it on in Settings.</li>
+      </ul>
+      <p><a href="/privacy.html" class="inline">Read the privacy policy</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" class="section stack pad-top">
+  <h2 class="h2">Pricing</h2>
+  <div class="compare">
+    <div class="col">
+      <h3>Free</h3>
+      <ul>
+        <li>Writing and entries</li>
+        <li>Photos</li>
+        <li>Voice notes</li>
+        <li>Search and tags</li>
+        <li>iCloud sync</li>
+        <li>Markdown export</li>
+      </ul>
+    </div>
+    <div class="col">
+      <h3>JotBee Plus</h3>
+      <ul>
+        <li>PDF export</li>
+        <li>More themes</li>
+        <li>More notebooks</li>
+        <li>Photo layouts</li>
+      </ul>
+      <p class="price">Monthly, yearly (both with a 2-week free trial) or lifetime.</p>
+    </div>
+  </div>
+  <p class="early">Early users get Plus free forever. Download now and you’re still an early user — recognized automatically, no code needed.</p>
+</section>
+
+<section id="domain" class="section stack pad-top">
+  <h2 class="h2">About this domain</h2>
+  <p class="intro"><strong>Why freejournal.app?</strong> This was the first domain I bought when I started building. Before there was a product, before there was a name, there was just an idea — a free journal app that gets out of your way. The product changed names twice in two months. The domain stayed.</p>
+  <div class="timeline">
+    <div class="step">
+      <span class="when">2025 · Mar · the idea</span>
+      <h3>FreeJournal</h3>
+      <p>I bought <code>freejournal.app</code> the night I decided I wanted to make something. I didn’t know how to code. I didn’t have a design. I just had a name and a feeling: every journal app was either too heavy, too paid, or abandoned.</p>
+    </div>
+    <div class="step">
+      <span class="when">2025 · Apr · the first build</span>
+      <h3>BabyJournal</h3>
+      <p>One month in, the idea found its first shape — a place to record my child’s growth. I renamed it BabyJournal. It was small, ugly, and only I used it. But it worked. I learned that I could build things, even without writing the code myself.</p>
+    </div>
+    <div class="step">
+      <span class="when">2025 · May · today</span>
+      <h3>JotBee</h3>
+      <p>Recording isn’t just for parents — everyone deserves a little bee that helps gather the moments. Two months from idea to ship, the app became JotBee: native SwiftUI, iCloud sync, free to download. Same idea. Better craft.</p>
+    </div>
+  </div>
+  <blockquote class="quote">
+    <p>“I’m not a programmer. I work an office job at an insurance company. But I know exactly what I want. AI is my development partner — I define the experience, AI writes the code. Like renovating a house: I can’t lay bricks, but I know exactly what kind of home I want to live in.”</p>
+    <cite>— ClearSky</cite>
+  </blockquote>
+</section>
+
+<section id="faq" class="band">
+  <div class="cols">
+    <div class="col-head"><h2 class="h2">Questions</h2></div>
+    <dl class="faq">
+      {%- for f in faq %}
+      <dt>{{ f.q }}</dt>
+      <dd>{{ f.a }}</dd>
+      {%- endfor %}
+    </dl>
+  </div>
+</section>
+
+<section class="section pad-top" style="padding-bottom:64px">
+  <a class="btn" href="{{ site.appStore }}">Download on the App Store</a>
+</section>

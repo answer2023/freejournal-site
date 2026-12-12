@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'none'; base-uri 'self'; form-action 'none'">
+<title>{{ pageTitle or site.title }}</title>
+<meta name="description" content="{{ description or site.description }}">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<link rel="alternate" hreflang="en" href="{{ site.url }}{{ page.url }}">
+<link rel="alternate" hreflang="zh-CN" href="https://jotbee.app{{ page.url }}">
+{% if page.url == "/" %}<link rel="alternate" hreflang="x-default" href="{{ site.url }}/">{% endif %}
+<meta name="apple-itunes-app" content="app-id=6761894417">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:title" content="{{ ogTitle or 'JotBee — A private journal that just lets you write' }}">
+<meta property="og:description" content="{{ ogDescription or 'A native journal for iPhone, iPad and Mac. No account, no ads. Your journal stays in your own iCloud.' }}">
+<meta property="og:image" content="{{ site.url }}/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ ogTitle or 'JotBee — A private journal that just lets you write' }}">
+<meta name="twitter:description" content="{{ ogDescription or 'A native journal for iPhone, iPad and Mac. No account, no ads. Your journal stays in your own iCloud.' }}">
+<meta name="twitter:image" content="{{ site.url }}/assets/og-image.png">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/serif-900-core.woff2">
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/site.css">
+{% if page.url == "/" %}{% include "ld.njk" %}{% endif %}
+</head>
+<body>
+<a href="#main" class="skip">Skip to main content</a>
+<div class="wrap">
+<nav class="nav" aria-label="Main">
+  <a href="/" class="brand"><img class="app-icon" src="/assets/jotbee-icon-192.png" width="28" height="28" alt="">JotBee</a>
+  <div class="links">
+    <a href="/#features">Features</a><a href="/#privacy">Privacy</a><a href="/#pricing">Pricing</a><a href="/#domain">The domain</a><a class="btn btn-sm" href="{{ site.appStore }}">App Store</a>
+  </div>
+</nav>
+</div>
+<main id="main">
+{{ content | safe }}
+</main>
+<footer class="site-foot">
+  <div class="in">
+    <span class="l"><span>JotBee by ClearSky — an independent studio. One person + AI, building tools we’d use ourselves.</span><span>No analytics, no cookies, no third-party scripts on this site.</span><span>freejournal.app since March 2025.</span></span>
+    <span class="r"><a href="/privacy.html" class="inline is-muted">Privacy</a><a href="https://jotbee.app/" class="inline is-muted" hreflang="zh-CN">中文 (jotbee.app)</a><a href="https://tangzhihong.com/" class="inline is-muted">Developer (tangzhihong.com)</a><a href="mailto:{{ site.email }}" class="inline is-muted">Contact</a></span>
+  </div>
+</footer>
+</body>
+</html>

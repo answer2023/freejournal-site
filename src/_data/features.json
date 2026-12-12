@@ -1,0 +1,11 @@
+[
+  {"name": "Photos", "text": "Four layouts — classic, column, polaroid, magazine. Like, star and comment on single photos; starred ones gather in My Favorites."},
+  {"name": "Voice notes", "text": "Record one or several voice notes inside an entry. Listen on iPhone, iPad and Mac."},
+  {"name": "Search & tags", "text": "Full-text search and multi-tag filters."},
+  {"name": "Themes & fonts", "text": "Several themes, your choice of body font and text size."},
+  {"name": "Write into the past", "text": "Missed a day? Write it later, and change an entry’s date or time whenever you like."},
+  {"name": "Notebooks", "text": "Reorder by dragging, merge notebooks, move entries between them."},
+  {"name": "Gentle reflections", "text": "When you finish an entry, JotBee can respond with a short reflection, in a style you choose."},
+  {"name": "Weather & location", "text": "Off by default. Switch it on in Settings and it is recorded from then on."},
+  {"name": "9 languages", "text": "Nine interface languages, switchable in Settings at any time."}
+]
