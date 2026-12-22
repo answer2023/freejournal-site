@@ -4,7 +4,7 @@
 
 ## Key facts
 
-- Current version: 1.5.3.
+- Current version: 1.6.0.
 - Platforms: iPhone and iPad (iOS / iPadOS 17.0+) and Mac (macOS 14.0+). 9 interface languages.
 - Content: text, photos and voice notes in one entry; four photo layouts (classic, column, polaroid, magazine); like, star and comment on single photos; full-text search; multi-tag filters; themes, fonts and text sizes; write into past days and change entry dates; notebooks you can reorder, merge and move entries between.
 - Privacy: no sign-up; no developer server; sync via the user's own iCloud private database; no ads; no analytics or tracking SDKs.
@@ -18,4 +18,4 @@
 - [Home](https://freejournal.app/)
 - [Privacy policy](https://freejournal.app/privacy.html)
 - [Chinese site](https://jotbee.app/)
-- [Developer](https://tangzhihong.com/)
+- [Developer: ClearSky on X](https://x.com/answer2024)

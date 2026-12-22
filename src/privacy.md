@@ -67,7 +67,7 @@ If this policy changes, we will post the update on this page and change the effe
 
 ## 10. Contact
 
-Questions about privacy: hi@tangzhihong.com
+Questions about privacy: support@jotbee.app
 
 </section>
 
@@ -134,6 +134,6 @@ JotBee 可作为家庭日记使用。我们不会有意从儿童处收集超出�
 
 ## 十、联系我们
 
-隐私相关问题请联系：hi@tangzhihong.com
+隐私相关问题请联系：support@jotbee.app
 
 </section>
