@@ -8,9 +8,9 @@
   {"q": "Can I export my journal?",
    "a": "Yes. Everyone can export all entries to Markdown, a plain-text format any editor can open. On Mac, photos are exported into a folder alongside. JotBee Plus adds PDF export by month or quarter, with your first photo as the cover."},
   {"q": "Is JotBee free?",
-   "a": "JotBee is free to download and write in. JotBee Plus is optional and unlocks extras such as PDF export, more themes, more notebooks and photo layouts. Monthly and yearly plans include a 2-week free trial. Early users keep Plus free forever; the app recognizes them automatically, no code needed."},
+   "a": "JotBee is free to download and write in. JotBee Plus is optional and unlocks extras such as voice-to-text, PDF export, photo layouts, On This Day and more notebooks. Monthly and yearly plans include a 2-week free trial. Early users keep Plus free forever; the app recognizes them automatically, no code needed."},
   {"q": "Which devices does JotBee support?",
-   "a": "iPhone and iPad (iOS and iPadOS 17.0 or later) and Mac (macOS 14.0 or later), in 9 interface languages."},
+   "a": "iPhone and iPad (iOS and iPadOS 17.0 or later) and Mac (macOS 14.0 or later), plus Apple Watch paired with an iPhone, in 9 interface languages."},
   {"q": "Does JotBee record weather and location?",
    "a": "Only if you turn it on. Weather and location are off by default and can be enabled in Settings."}
 ]

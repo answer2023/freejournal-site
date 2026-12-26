@@ -2,7 +2,8 @@
 layout: base.njk
 permalink: /
 ---
-<header id="top" class="hero product">
+<header id="top" class="hero product has-shot">
+  <div class="hero-text">
   <img class="app-icon" src="/assets/jotbee-icon-192.png" width="96" height="96" alt="JotBee app icon">
   <h1>A free journal<br><span class="hl">that just lets you write.</span></h1>
   <p class="lead">No account. No ads. Your journal stays in your own iCloud. Open it, write, close it — that’s the whole product.</p>
@@ -10,14 +11,37 @@ permalink: /
     <a class="btn" href="{{ site.appStore }}">Download on the App Store</a>
     <a class="inline" href="#domain">Why this domain</a>
   </div>
-  <p class="sub">v{{ site.version }} · iPhone · iPad · Mac · Free to download, Plus optional</p>
+  <p class="sub">v{{ site.version }} · iPhone · iPad · Mac · Apple Watch · Free to download, Plus optional</p>
+  </div>
+  <img class="hero-shot" src="/assets/shots/hero.webp" width="760" height="1179" alt="JotBee timeline: one page a day, with photos and text together">
 </header>
+
+<section class="shots" aria-label="App screenshots">
+  <ul tabindex="0" aria-label="App screenshots">
+    <li><img src="/assets/shots/02.webp" width="600" height="1304" loading="lazy" alt="A voice note turned into text you can edit before adding it"></li>
+    <li><img src="/assets/shots/03.webp" width="600" height="1304" loading="lazy" alt="One entry in four photo layouts"></li>
+    <li><img src="/assets/shots/04.webp" width="600" height="1304" loading="lazy" alt="Like, star and comment on a single photo"></li>
+    <li><img src="/assets/shots/05.webp" width="600" height="1304" loading="lazy" alt="Find entries with full-text search and tags"></li>
+    <li><img src="/assets/shots/06.webp" width="600" height="1304" loading="lazy" alt="PDF export with photos kept whole"></li>
+  </ul>
+</section>
 
 <section class="section">
   <div class="three principles">
     <div class="principle"><h3>Opens to the page</h3><p>No splash screen, no onboarding. It opens straight to the editor.</p></div>
     <div class="principle"><h3>Yours alone</h3><p>No sign-up, no server of ours. Entries sync only through your own iCloud, so we can’t read them.</p></div>
     <div class="principle"><h3>Take it with you</h3><p>Export everything to Markdown anytime. Nothing is locked in.</p></div>
+  </div>
+</section>
+
+<section id="new" class="section stack">
+  <h2 class="h2">What’s new</h2>
+  <p class="small new-note">On iPhone and iPad first. The Mac app is currently {{ site.macVersion }}.</p>
+  <div>
+    <div class="row"><h3 class="t">Letters to the future</h3><span class="d"><span>Pick a day ahead and write to the person you’ll be. The letter shows up in that day’s timeline.</span></span></div>
+    <div class="row"><h3 class="t">Apple Watch</h3><span class="d"><span>Raise your wrist and speak, or record a clip, and it’s an entry. Start from a watch face complication.</span></span></div>
+    <div class="row"><h3 class="t">Widgets &amp; Shortcuts</h3><span class="d"><span>Start writing from the Home Screen or Lock Screen, or with Siri and Shortcuts.</span></span></div>
+    <div class="row"><h3 class="t">On This Day</h3><span class="d"><span>See what you wrote on this day in past years, or look back week by week. Part of Plus.</span></span></div>
   </div>
 </section>
 
@@ -61,6 +85,7 @@ permalink: /
         <li>Photos</li>
         <li>Voice notes</li>
         <li>Search and tags</li>
+        <li>All 8 themes</li>
         <li>iCloud sync</li>
         <li>Markdown export</li>
       </ul>
@@ -68,15 +93,17 @@ permalink: /
     <div class="col">
       <h3>JotBee Plus</h3>
       <ul>
+        <li>Voice notes to text</li>
         <li>PDF export</li>
-        <li>More themes</li>
+        <li>Photo layouts, likes and comments</li>
+        <li>On This Day</li>
         <li>More notebooks</li>
-        <li>Photo layouts</li>
       </ul>
       <p class="price">Monthly, yearly (both with a 2-week free trial) or lifetime.</p>
     </div>
   </div>
   <p class="early">Early users keep Plus free forever, recognized automatically, no code needed. New subscribers get a 2-week free trial.</p>
+  <p class="small">All themes are free from 1.6.1. The Mac app is currently {{ site.macVersion }}.</p>
 </section>
 
 <section id="domain" class="section stack pad-top">
@@ -84,17 +111,17 @@ permalink: /
   <p class="intro"><strong>Why freejournal.app?</strong> This was the first domain I bought when I started building. Before there was a product, before there was a name, there was just an idea — a free journal app that gets out of your way. The product changed names twice in two months. The domain stayed.</p>
   <div class="timeline">
     <div class="step">
-      <span class="when">2025 · Mar · the idea</span>
+      <span class="when">2026 · Mar · the idea</span>
       <h3>FreeJournal</h3>
       <p>I bought <code>freejournal.app</code> the night I decided I wanted to make something. I didn’t know how to code. I didn’t have a design. I just had a name and a feeling: every journal app was either too heavy, too paid, or abandoned.</p>
     </div>
     <div class="step">
-      <span class="when">2025 · Apr · the first build</span>
+      <span class="when">2026 · Apr · the first build</span>
       <h3>BabyJournal</h3>
       <p>One month in, the idea found its first shape — a place to record my child’s growth. I renamed it BabyJournal. It was small, ugly, and only I used it. But it worked. I learned that I could build things, even without writing the code myself.</p>
     </div>
     <div class="step">
-      <span class="when">2025 · May · today</span>
+      <span class="when">2026 · May · today</span>
       <h3>JotBee</h3>
       <p>Recording isn’t just for parents — everyone deserves a little bee that helps gather the moments. Two months from idea to ship, the app became JotBee: native SwiftUI, iCloud sync, free to download. Same idea. Better craft.</p>
     </div>
